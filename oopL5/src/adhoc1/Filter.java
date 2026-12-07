@@ -1,0 +1,21 @@
+package adhoc1;
+
+import java.util.*;
+
+public class Filter<T> {
+	private List<T> sourceList;
+	
+	public Filter(List<T> sourceList) {
+		this.sourceList = sourceList;
+	}
+	
+	List<T> filter (FilterPredicate<T> filterPredicate) {
+		ArrayList<T> resultList = new ArrayList<T> ();
+		for (T elem : sourceList) {
+			if (filterPredicate.isMatching(elem)) {
+				resultList.add(elem);
+			}
+		}
+		return resultList;
+	}
+}
