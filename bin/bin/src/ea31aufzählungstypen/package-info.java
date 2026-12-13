@@ -1,0 +1,1 @@
+package ea31aufzählungstypen;
