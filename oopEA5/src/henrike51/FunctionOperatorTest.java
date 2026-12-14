@@ -23,9 +23,24 @@ public class FunctionOperatorTest {
 			}
 		};
 		
+		IntIntFunction f11 = (input) -> {return input-1;};
+		
+		IntIntFunction f21 = (input) -> {
+			switch (input%2) {
+			case 0:
+				return input/2;
+			case 1:
+				return 3*input+1;
+			default:
+				System.out.println("Wenn Sie diesen Text sehen, wurden die Grundfesten der Mathematik erschütert.");
+				return 42;
+			}
+		};
 		
 		System.out.println(operator.operate(f1, 10, -10));
 		System.out.println(operator.operate(f2, 27, 1));
+		System.out.println(operator.operate(f11, 10, -10));
+		System.out.println(operator.operate(f21, 27, 1));
 		
 	}
 
