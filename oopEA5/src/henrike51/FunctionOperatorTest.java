@@ -32,7 +32,7 @@ public class FunctionOperatorTest {
 			case 1:
 				return 3*input+1;
 			default:
-				System.out.println("Wenn Sie diesen Text sehen, wurden die Grundfesten der Mathematik erschütert.");
+				System.out.println("Wenn Sie diesen Text sehen, wurden die Grundfesten der Mathematik erschüttert.");
 				return 42;
 			}
 		};
@@ -41,7 +41,5 @@ public class FunctionOperatorTest {
 		System.out.println(operator.operate(f2, 27, 1));
 		System.out.println(operator.operate(f11, 10, -10));
 		System.out.println(operator.operate(f21, 27, 1));
-		
 	}
-
 }
