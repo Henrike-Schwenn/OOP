@@ -1,1 +1,0 @@
-package ea34abstrakteklassen;

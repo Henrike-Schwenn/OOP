@@ -1,4 +1,5 @@
 package henrike52;
+import java.awt.*;
 import javax.swing.*;
 
 public class EggTimerViewTest {
@@ -15,6 +16,8 @@ public class EggTimerViewTest {
             	kurzzeitwecker.setVisible(true);
             	kurzzeitwecker.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
             	kurzzeitwecker.add(view60);
+            	view60.paintComponent();
+            	
             }
 		});
 	}
