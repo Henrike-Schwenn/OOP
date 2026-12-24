@@ -13,7 +13,7 @@ public class EggTimerView extends JPanel {
 		this.paintComponent(g);
 	}
 	
-	public void paintComponent(Graphics g) {
+	protected void paintComponent(Graphics g) {
 		Graphics2D g2D = (Graphics2D) g;
 		g2D.fillArc(300, 300, 300, 300, -90, 270);
 	}
