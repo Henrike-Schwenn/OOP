@@ -20,8 +20,9 @@ abstract class Wesen extends Thread {
 			try {
 				sleep(random.nextInt(5000));
 			} catch (InterruptedException ie) {
+				Thread.currentThread().interrupt();
 			}
-		} while (!istHandelnNoetig());
+		} while (!istHandelnNoetig() && !interrupted());
 		handeln();
 	}
 	
